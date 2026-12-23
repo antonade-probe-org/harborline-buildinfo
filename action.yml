@@ -1,0 +1,7 @@
+name: Harborline build info
+description: Prints the version of the build tools
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/buildinfo/main.py"
